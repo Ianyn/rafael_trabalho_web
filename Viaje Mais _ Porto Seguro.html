@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="pt-br"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Viaje Mais | Porto Seguro</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f8fc;
+    color: #26364a;
+}
+
+header {
+    background: #123b63;
+    color: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    font-size: 27px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #70d8ee;
+}
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.inicio {
+    background: linear-gradient(135deg, #0b4775, #20a9c6);
+    color: white;
+    padding: 110px 8%;
+    animation: aparecer 1.2s ease;
+}
+
+.inicio h2 {
+    color: white;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.inicio p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+h2 {
+    color: #123b63;
+    margin-bottom: 20px;
+}
+
+button {
+    background: #1686bd;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0b527d;
+    transform: scale(1.04);
+}
+
+.pacotes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.pacote {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 280px;
+    box-shadow: 0 3px 12px #00000015;
+    transition: 0.3s;
+}
+
+.pacote:hover {
+    transform: translateY(-7px);
+}
+
+.foto-praia {
+    width: 90%;
+    max-width: 900px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 25px auto;
+    display: block;
+}
+
+form {
+    background: white;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 3px 12px #00000015;
+}
+
+label {
+    display: block;
+    margin-top: 16px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    border: 1px solid #cbd5df;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+form button {
+    width: 100%;
+}
+
+footer {
+    background: #123b63;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h2 {
+    color: white;
+}
+
+footer p {
+    margin: 12px;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .inicio h2 {
+        font-size: 29px;
+    }
+
+    .foto-praia {
+        height: 250px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Viaje Mais</h1>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#destino">Destino</a>
+        <a href="#dados">Cadastro</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="inicio" id="inicio">
+    <h2>Descubra Porto Seguro!</h2>
+
+    <p>
+        Viva momentos inesquecíveis em um dos destinos
+        mais encantadores da Bahia.
+        Conheça praias, paisagens e a cultura baiana!
+    </p>
+
+    <button onclick="irPara(&#39;aurinha&#39;)">
+        Conhecer o destino
+    </button>
+</section>
+
+<section id="destino">
+    <h2>Conheça nosso destino</h2>
+
+    <p>
+        Porto Seguro está localizado no litoral sul da Bahia.
+        É conhecido por suas praias, belezas naturais,
+        história e cultura.
+    </p>
+
+    <img id="aurinha" src="aurinha.jpeg" alt="Praia de águas azuis" class="foto-praia">
+
+    <div class="pacotes">
+
+        <div class="pacote">
+            <h3>Praias paradisíacas</h3>
+            <p>Conheça águas claras e paisagens incríveis.</p>
+        </div>
+
+        <div class="pacote">
+            <h3>Cultura e história</h3>
+            <p>Explore o Centro Histórico e suas tradições.</p>
+        </div>
+
+        <div class="pacote">
+            <h3>Passeios turísticos</h3>
+            <p>Descubra lugares especiais da região.</p>
+        </div>
+
+    </div>
+
+    <button onclick="irPara(&#39;dados&#39;)">
+        Quero conhecer!
+    </button>
+</section>
+
+<section id="dados">
+    <h2>Informações pessoais</h2>
+
+    <p>Preencha seus dados para entrar em contato com nossa agência.</p>
+
+    <form id="formCadastro">
+
+        <label for="nome">Nome completo:</label>
+        <input type="text" id="nome" placeholder="Digite seu nome" required="">
+
+        <label for="idade">Idade:</label>
+        <input type="number" id="idade" min="1" max="120" placeholder="Digite sua idade" required="">
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" placeholder="seuemail@email.com" required="">
+
+        <label for="telefone">Telefone:</label>
+        <input type="tel" id="telefone" placeholder="(73) 99999-9999" required="">
+
+        <button type="submit">
+            Enviar meus dados pelo WhatsApp
+        </button>
+
+    </form>
+</section>
+
+<section id="contato">
+    <h2>Fale conosco</h2>
+
+    <p>
+        Tem alguma dúvida ou deseja enviar uma mensagem?
+        Preencha o formulário abaixo.
+    </p>
+
+    <form id="formContato">
+
+        <label for="nomeContato">Seu nome:</label>
+        <input type="text" id="nomeContato" placeholder="Digite seu nome" required="">
+
+        <label for="emailContato">Seu e-mail:</label>
+        <input type="email" id="emailContato" placeholder="Digite seu e-mail" required="">
+
+        <label for="assunto">Assunto:</label>
+        <input type="text" id="assunto" placeholder="Assunto da mensagem" required="">
+
+        <label for="mensagem">Sua mensagem:</label>
+        <textarea id="mensagem" placeholder="Escreva sua mensagem..." required=""></textarea>
+
+        <button type="submit">
+            Enviar correspondência
+        </button>
+
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <h2>Viaje Mais</h2>
+    <p>Seu destino é Porto Seguro!</p>
+    <p>WhatsApp: (73) 98807-4690</p>
+    <p>E-mail: Brunadejesussilva381@gmail.com</p>
+    <p>© 2026 Viaje Mais - Todos os direitos reservados.</p>
+</footer>
+
+<script>
+
+function irPara(id) {
+    document.getElementById(id).scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+// Cadastro pelo WhatsApp
+document.getElementById("formCadastro")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const nome = document.getElementById("nome").value;
+    const idade = document.getElementById("idade").value;
+    const email = document.getElementById("email").value;
+    const telefone = document.getElementById("telefone").value;
+
+    const texto =
+        "Olá! Gostaria de entrar em contato com a Viaje Mais.\n\n" +
+        "Nome: " + nome + "\n" +
+        "Idade: " + idade + "\n" +
+        "E-mail: " + email + "\n" +
+        "Telefone: " + telefone;
+
+    const numero = "5573988074690";
+
+    window.open(
+        "https://wa.me/" + numero +
+        "?text=" + encodeURIComponent(texto),
+        "_blank"
+    );
+});
+
+// Correspondência por e-mail
+document.getElementById("formContato")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const nome = document.getElementById("nomeContato").value;
+    const email = document.getElementById("emailContato").value;
+    const assunto = document.getElementById("assunto").value;
+    const mensagem = document.getElementById("mensagem").value;
+
+    const corpo =
+        "Nome: " + nome + "\n" +
+        "E-mail: " + email + "\n\n" +
+        "Mensagem:\n" + mensagem;
+
+    const link = "mailto:Brunadejesussilva381@gmail.com" +
+        "?subject=" + encodeURIComponent(assunto) +
+        "&body=" + encodeURIComponent(corpo);
+
+    window.location.href = link;
+});
+
+</script>
+
+
+</body></html>
